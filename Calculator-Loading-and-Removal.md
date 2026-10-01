@@ -1,6 +1,6 @@
 # Loading and Removal
 
-**Site page:** [/calculators/loading/](https://wastewater.jasonchance.com/calculators/loading/)
+**Site page:** [/calculators/loading/](https://wastewaterfieldguide.com/calculators/loading/)
 **Source:** `src/lib/loading.ts` (280 lines) · `src/components/calculators/LoadingCalculator.astro`
 Written against app commit `7106fd0`.
 

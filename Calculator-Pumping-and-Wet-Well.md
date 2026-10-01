@@ -1,6 +1,6 @@
 # Pumping and Wet Well
 
-**Site page:** [/calculators/pumping/](https://wastewater.jasonchance.com/calculators/pumping/)
+**Site page:** [/calculators/pumping/](https://wastewaterfieldguide.com/calculators/pumping/)
 **Source:** `src/lib/pumping.ts` (411 lines) · `src/components/calculators/PumpingCalculator.astro`
 Written against app commit `7106fd0`.
 

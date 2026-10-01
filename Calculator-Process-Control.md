@@ -1,6 +1,6 @@
 # Process Control
 
-**Site page:** [/calculators/process-control/](https://wastewater.jasonchance.com/calculators/process-control/)
+**Site page:** [/calculators/process-control/](https://wastewaterfieldguide.com/calculators/process-control/)
 **Source:** `src/lib/processControl.ts` (262 lines) · `src/components/calculators/ProcessCalculator.astro`
 Written against app commit `7106fd0`.
 

@@ -1,6 +1,6 @@
 # Three Names, One Formula
 
-**Site page:** [/operator-math/three-names/](https://wastewater.jasonchance.com/operator-math/three-names/)
+**Site page:** [/operator-math/three-names/](https://wastewaterfieldguide.com/operator-math/three-names/)
 **Source:** `src/components/operator-math/ThreeNames.astro` (150 lines)
 Written against app commit `7106fd0`.
 

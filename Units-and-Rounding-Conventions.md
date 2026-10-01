@@ -87,7 +87,7 @@ Two consequences worth knowing:
 
 The calculators do **not** guess units. Each field is labeled with the unit it expects, and the arithmetic assumes it. The one place conversion is offered is flow, where `dosage.ts` exports a `flowUnits` table so MGD / gpm / gpd can be entered directly.
 
-Everywhere else, the pie-wheel rule applies: **convert first.** The [Conversion Factors](https://wastewater.jasonchance.com/operator-reference/conversion-factors/) page exists for exactly this.
+Everywhere else, the pie-wheel rule applies: **convert first.** The [Conversion Factors](https://wastewaterfieldguide.com/operator-reference/conversion-factors/) page exists for exactly this.
 
 ## Related pages
 

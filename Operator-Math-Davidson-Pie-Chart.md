@@ -1,6 +1,6 @@
 # Davidson Pie Chart
 
-**Site page:** [/operator-math/davidson-pie-chart/](https://wastewater.jasonchance.com/operator-math/davidson-pie-chart/)
+**Site page:** [/operator-math/davidson-pie-chart/](https://wastewaterfieldguide.com/operator-math/davidson-pie-chart/)
 **Source:** `src/components/operator-math/DavidsonCalculator.astro` (552 lines) · `PieFigure.astro` (154 lines)
 Written against app commit `7106fd0`.
 
@@ -71,7 +71,7 @@ Once you see the pie chart, you see it all over the site. Every one of these is 
 | Force | lb | pressure × area |
 | Ohm's law | volts | amps × ohms |
 
-The [Operator Reference formulas page](https://wastewater.jasonchance.com/operator-reference/formulas/) carries twelve such wheels, defined in `src/data/pie-wheels.ts`. Area and volume wheels work the same way — area of a circle is $0.785 \times D^2$ as a two-wedge pie.
+The [Operator Reference formulas page](https://wastewaterfieldguide.com/operator-reference/formulas/) carries twelve such wheels, defined in `src/data/pie-wheels.ts`. Area and volume wheels work the same way — area of a circle is $0.785 \times D^2$ as a two-wedge pie.
 
 The rules printed with them:
 

@@ -7,11 +7,11 @@ Written against app commit `7106fd0`. All counts below were produced by importin
 
 | Page | Data module | Size |
 | --- | --- | --- |
-| [Formulas](https://wastewater.jasonchance.com/operator-reference/formulas/) | `src/data/formulas.ts` | 75 formulas in 7 domains |
-| [Pie Wheels](https://wastewater.jasonchance.com/operator-reference/pie-wheels/) | `src/data/pie-wheels.ts` | 12 wheels |
-| [Conversion Factors](https://wastewater.jasonchance.com/operator-reference/conversion-factors/) | `src/data/conversions.ts` | 26 conversions in 6 groups |
-| [Abbreviations](https://wastewater.jasonchance.com/operator-reference/abbreviations/) | `src/data/abbreviations.ts` | 73 entries |
-| [Safety](https://wastewater.jasonchance.com/operator-reference/safety/) | `src/data/safety.ts` | 37 items in 8 sections |
+| [Formulas](https://wastewaterfieldguide.com/operator-reference/formulas/) | `src/data/formulas.ts` | 75 formulas in 7 domains |
+| [Pie Wheels](https://wastewaterfieldguide.com/operator-reference/pie-wheels/) | `src/data/pie-wheels.ts` | 12 wheels |
+| [Conversion Factors](https://wastewaterfieldguide.com/operator-reference/conversion-factors/) | `src/data/conversions.ts` | 26 conversions in 6 groups |
+| [Abbreviations](https://wastewaterfieldguide.com/operator-reference/abbreviations/) | `src/data/abbreviations.ts` | 73 entries |
+| [Safety](https://wastewaterfieldguide.com/operator-reference/safety/) | `src/data/safety.ts` | 37 items in 8 sections |
 
 **Every one of these pages is data plus a renderer.** The `.mdx` file sets the route and frontmatter; a component maps over an exported array. Nothing is hand-written markup, which is why the pages stay consistent and why adding an entry is a one-line change.
 

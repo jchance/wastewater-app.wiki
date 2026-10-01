@@ -1,6 +1,6 @@
 # Cost and Days of Supply
 
-**Site page:** [/operator-math/cost-and-supply/](https://wastewater.jasonchance.com/operator-math/cost-and-supply/)
+**Site page:** [/operator-math/cost-and-supply/](https://wastewaterfieldguide.com/operator-math/cost-and-supply/)
 **Source:** `src/components/operator-math/CostAndSupply.astro` (71 lines)
 Written against app commit `7106fd0`.
 

@@ -2,7 +2,7 @@
 
 A responsive, offline-capable cheatsheet for wastewater treatment operators: reference tables, operator math explainers, and step-by-step calculators.
 
-**Live site:** https://wastewater.jasonchance.com
+**Live site:** https://wastewaterfieldguide.com
 **Source:** [jchance/wastewater-app](https://github.com/jchance/wastewater-app)
 
 > [!WARNING]

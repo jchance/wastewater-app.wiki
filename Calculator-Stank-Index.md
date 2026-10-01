@@ -1,6 +1,6 @@
 # Stank Index
 
-**Site page:** [/calculators/stank-index/](https://wastewater.jasonchance.com/calculators/stank-index/)
+**Site page:** [/calculators/stank-index/](https://wastewaterfieldguide.com/calculators/stank-index/)
 **Source:** `src/lib/stank.ts` (253 lines) · `src/components/calculators/StankCalculator.astro`
 Written against app commit `7106fd0`.
 

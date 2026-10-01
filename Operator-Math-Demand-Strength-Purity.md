@@ -1,6 +1,6 @@
 # Demand, Strength and Purity
 
-**Site page:** [/operator-math/demand-strength-purity/](https://wastewater.jasonchance.com/operator-math/demand-strength-purity/)
+**Site page:** [/operator-math/demand-strength-purity/](https://wastewaterfieldguide.com/operator-math/demand-strength-purity/)
 **Source:** `src/components/operator-math/AdjustingTheNumbers.astro` (189 lines)
 Written against app commit `7106fd0`.
 

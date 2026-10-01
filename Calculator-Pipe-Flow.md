@@ -1,6 +1,6 @@
 # Pipe Flow
 
-**Site page:** [/calculators/pipe-flow/](https://wastewater.jasonchance.com/calculators/pipe-flow/)
+**Site page:** [/calculators/pipe-flow/](https://wastewaterfieldguide.com/calculators/pipe-flow/)
 **Source:** `src/lib/pipeFlow.ts` (238 lines) · `src/components/calculators/PipeFlowCalculator.astro`
 Written against app commit `7106fd0`.
 

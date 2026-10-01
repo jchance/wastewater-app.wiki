@@ -1,6 +1,6 @@
 # Chemical Dosage
 
-**Site page:** [/calculators/chemical-dosage/](https://wastewater.jasonchance.com/calculators/chemical-dosage/)
+**Site page:** [/calculators/chemical-dosage/](https://wastewaterfieldguide.com/calculators/chemical-dosage/)
 **Source:** `src/lib/dosage.ts` (95 lines) · `src/components/calculators/DosageCalculator.astro`
 Written against app commit `7106fd0`.
 

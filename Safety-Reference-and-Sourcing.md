@@ -1,6 +1,6 @@
 # Safety Reference and Sourcing
 
-**Site page:** [/operator-reference/safety/](https://wastewater.jasonchance.com/operator-reference/safety/)
+**Site page:** [/operator-reference/safety/](https://wastewaterfieldguide.com/operator-reference/safety/)
 **Source:** `src/data/safety.ts` (500 lines)
 Written against app commit `7106fd0`. Counts below were produced by importing and measuring the module.
 

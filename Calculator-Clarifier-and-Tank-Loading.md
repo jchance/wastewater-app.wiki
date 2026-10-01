@@ -1,6 +1,6 @@
 # Clarifier and Tank Loading
 
-**Site page:** [/calculators/clarifier/](https://wastewater.jasonchance.com/calculators/clarifier/)
+**Site page:** [/calculators/clarifier/](https://wastewaterfieldguide.com/calculators/clarifier/)
 **Source:** `src/lib/clarifier.ts` (331 lines) · `src/components/calculators/ClarifierCalculator.astro`
 Written against app commit `7106fd0`.
 
