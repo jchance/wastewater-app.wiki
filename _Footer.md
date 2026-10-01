@@ -1,0 +1,1 @@
+Formulas and default values are provided for convenience. **Always verify against your own plant data, permits, and SOPs.** · [Site](https://wastewater.jasonchance.com) · [Repo](https://github.com/jchance/wastewater-app)
